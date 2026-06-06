@@ -14,4 +14,4 @@ React
 Redux Toolkit Query (RTK Query)
 CoinGecko API
 JavaScript
-Tailwind 
+Tailwind
